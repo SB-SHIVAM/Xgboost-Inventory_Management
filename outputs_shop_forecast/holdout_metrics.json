@@ -1,0 +1,22 @@
+{
+  "xgboost": {
+    "mae_units_per_item_day": 1.717560887336731,
+    "rmse_units_per_item_day": 3.174142599105835,
+    "wape": 0.7239024043083191,
+    "forecast_total_units": 3692.3330078125,
+    "actual_total_units": 3521.0
+  },
+  "same_weekday_last_week_baseline": {
+    "mae_units_per_item_day": 2.3510782718658447,
+    "rmse_units_per_item_day": 4.9365925788879395,
+    "wape": 0.9909116625785828,
+    "forecast_total_units": 3576.0,
+    "actual_total_units": 3521.0
+  },
+  "evaluation": {
+    "holdout_days": 28,
+    "holdout_start": "2026-06-03",
+    "holdout_end": "2026-06-30",
+    "item_count": 53
+  }
+}

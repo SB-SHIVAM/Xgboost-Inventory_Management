@@ -1,0 +1,44 @@
+{
+  "test_start": "2025-07-01",
+  "train_rows": 46084,
+  "test_rows": 9805,
+  "macro_f1_xgboost": 0.8158387785484725,
+  "macro_f1_rule_of_thumb": 0.7787175075307265,
+  "per_class": {
+    "OK": {
+      "precision": 0.9215353260869565,
+      "recall": 0.8736113347287071,
+      "f1-score": 0.896933630878585,
+      "support": 6211.0
+    },
+    "OVERSTOCK": {
+      "precision": 0.8447977877635672,
+      "recall": 0.9385560675883257,
+      "f1-score": 0.8892122976168819,
+      "support": 2604.0
+    },
+    "REORDER_NOW": {
+      "precision": 0.650390625,
+      "recall": 0.6727272727272727,
+      "f1-score": 0.6613704071499503,
+      "support": 990.0
+    }
+  },
+  "confusion_matrix_rows_true_cols_pred": [
+    [
+      5426,
+      427,
+      358
+    ],
+    [
+      160,
+      2444,
+      0
+    ],
+    [
+      302,
+      22,
+      666
+    ]
+  ]
+}

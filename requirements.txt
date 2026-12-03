@@ -1,0 +1,4 @@
+# Recommended Python version: 3.11 (tested with 3.11.18).
+numpy>=1.24
+pandas>=2.0
+xgboost>=2.0,<4.0
