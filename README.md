@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Shop stock assistant
 
 Use Python 3.11 (tested with 3.11.18). The version noted in
@@ -40,3 +41,6 @@ python shop_assistant_gui.py --model-path "path\to\model.gguf"
 
 The local model download was not completed; supply a GGUF file before starting.
 The assistant uses the current stock snapshot and the saved judge model.
+=======
+# Xgboost-Inventory_Management
+>>>>>>> 74f6a40dfd300b4bb79eaec62f74bc98c76c9dc4
